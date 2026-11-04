@@ -1,4 +1,4 @@
-# Smooth j/k
+# Smooth Keyscroll
 
 Vimari-style smooth scrolling for Firefox, meant to run alongside Vimium.
 
@@ -35,7 +35,7 @@ unmap u
 ## 2. Install
 
 **Quick try (removed when Firefox restarts):** open `about:debugging#/runtime/this-firefox`,
-click **Load Temporary Add-on…**, and pick `manifest.json` in this folder.
+click **Load Temporary Add-on...**, and pick `manifest.json` in this folder.
 
 **Permanent:** release Firefox only installs add-ons that Mozilla has signed. Signing as
 *unlisted* is free and private: it never appears on addons.mozilla.org.
@@ -59,7 +59,7 @@ auto-update unlisted add-ons that have no update URL, so open the new `.xpi` the
 
 ## 3. Settings
 
-Open `about:addons`, then Smooth j/k → **Preferences**. Changes apply right away in open
+Open `about:addons`, then Smooth Keyscroll > **Preferences**. Changes apply right away in open
 tabs, and the box at the bottom lets you try them out.
 
 | Setting | Default | What it does |
@@ -73,7 +73,7 @@ Settings are saved with Firefox Sync if you use it.
 
 ## 4. Tuning the animation
 
-- **Keep Firefox's smooth scrolling on:** Settings → General → Browsing → *Use smooth
+- **Keep Firefox's smooth scrolling on:** Settings > General > Browsing > *Use smooth
   scrolling*. The add-on relies on that animation.
 - **Animation feel:** Firefox runs `behavior: "smooth"` scrolls with a spring model. In
   `about:config`, look for `layout.css.scroll-behavior.spring-constant` (lower is slower and
